@@ -23,3 +23,15 @@ where not exists (
   where b.event_id = e.id
 )
 order by e.id asc;
+
+-- Query 3: Available tech events
+select
+  id as event_id,
+  title,
+  available_seats,
+  price
+from events
+where category = 'tech'
+  and available_seats > 0
+  and date >= '2027-02-01 09:00:00+06'
+order by date asc, id asc;

@@ -73,4 +73,4 @@ All four queries were tested on PostgreSQL with the sample data, and the results
 
 ## Viva video
 
-Viva video link: <paste your public video link here>
+Viva video link: https://drive.google.com/drive/folders/1WXEwb4b30H_Iqc4Qj1c-8KPBQZpJriuZ?usp=sharing
